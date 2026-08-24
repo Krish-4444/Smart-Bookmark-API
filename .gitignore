@@ -1,0 +1,47 @@
+# ─── Dependencies ───────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ─── Build Output ────────────────────────────────────────────
+dist/
+build/
+out/
+
+# ─── Environment Variables ───────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ─── Prisma ──────────────────────────────────────────────────
+prisma/migrations/
+
+# ─── Logs ────────────────────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun-debug.log*
+
+# ─── Cache ───────────────────────────────────────────────────
+.cache/
+.turbo/
+*.tsbuildinfo
+
+# ─── OS Files ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ─── IDE / Editor ────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ─── Test Coverage ───────────────────────────────────────────
+coverage/

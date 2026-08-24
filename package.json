@@ -1,0 +1,28 @@
+{
+  "name": "bookmark-manager-api",
+  "version": "1.0.0",
+  "description": "Bookmark Manager GraphQL API using Bun, TypeScript, GraphQL Yoga, Prisma, and PostgreSQL",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "prisma:generate": "bunx prisma generate",
+    "prisma:migrate": "bunx prisma migrate dev",
+    "prisma:seed": "bun run prisma/seed.ts",
+    "prisma:studio": "bunx prisma studio",
+    "test": "bun test",
+    "test:integration": "bun test tests/integration/graphql.test.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.4.0",
+    "graphql": "^16.10.0",
+    "graphql-yoga": "^5.12.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^22.13.4",
+    "prisma": "^6.4.0",
+    "typescript": "^5.7.3"
+  }
+}
